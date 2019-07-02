@@ -1,0 +1,1 @@
+- Add option to not wait for triggered release to complete
