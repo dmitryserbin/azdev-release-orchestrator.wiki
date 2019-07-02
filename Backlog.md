@@ -1,1 +1,2 @@
-- Add option to not wait for triggered release to complete
+- [Add optional triggered release progress tracking](https://github.com/dmitryserbin/azdev-release-orchestrator/issues/4)
+- [Switch task parameters to use names instead of IDs](https://github.com/dmitryserbin/azdev-release-orchestrator/issues/4)
